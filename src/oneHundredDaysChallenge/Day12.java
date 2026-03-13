@@ -15,6 +15,7 @@ public class Day12 {
         for (int i = 0; i < names.length; i++) {
             if (findName.equals(names[i])) {
                 foundName = true;
+                break;
             }
         }
         if (foundName) {
